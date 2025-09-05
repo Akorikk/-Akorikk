@@ -56,42 +56,6 @@ I'm an **AI/ML Engineer** with expertise in building **Large & Small Language Mo
   <img src="https://colab.research.google.com/img/colab_favicon_256px.png" alt="google-colab" width="40" height="40"/> 
 
 
-**Languages & Frameworks**  
-<p align="left"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="50" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> 
-</p>  
-
-**LLMs & NLP**  
-<p align="left"> 
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/openai.svg" alt="chatgpt" width="40" height="40"/> 
-  <img src="https://github.com/user-attachments/assets/b0ebbe66-3781-4257-bdbd-22ae4479904f" alt="llama" width="40" height="40"/> 
-  <img src="https://github.com/user-attachments/assets/b3c11a34-7c14-48f5-b0ab-da4beac14203" alt="google gemma" width="40" height="40"/> 
-  <img src="https://github.com/user-attachments/assets/fc6e8b31-3162-4b10-a890-a440626523a9" alt="spacy" width="50" height="40" /> 
-  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="huggingface" width="40" height="40"/> 
-  <img src="https://github.com/user-attachments/assets/a6904259-2161-4006-a472-6207bfd860f5" alt="langchain" width="40" height="40"/> 
-</p>  
-
-**MLOps & Deployment**  
-<p align="left"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> 
-  <img src="https://github.com/user-attachments/assets/a67f8f4f-4674-4831-a6e0-0fca74150d4c" alt="mlflow" width="50" height="40" /> 
-  <img src="https://avatars.githubusercontent.com/u/45487711?s=200&v=4" alt="n8n" width="40" height="40"/> 
-  <img src="https://colab.research.google.com/img/colab_favicon_256px.png" alt="google-colab" width="40" height="40"/> 
-</p>  
-
-**Visualization & Analytics**  
-<p align="left"> 
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/jupyter/jupyter-icon.svg" alt="jupyter" width="40" height="40"/> 
-</p>  
-
- 
 </p>
 
 ### 
